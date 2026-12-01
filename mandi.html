@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Mandi Prices | Krishi Mitra.com</title>
+	<style>
+		:root{--green:#174c35;--ink:#1e2b23;--muted:#748078;--line:#e7ece8;--page:#f7f9f7;--surface:#fff;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink)}
+		*{box-sizing:border-box}body{margin:0;background:var(--page)}a{color:inherit;text-decoration:none}
+		.topbar{height:70px;background:var(--surface);border-bottom:1px solid var(--line)}.nav,.container{width:min(1120px,calc(100% - 40px));margin:auto}.nav{height:100%;display:flex;align-items:center;justify-content:space-between}.brand{font-size:19px;font-weight:750;color:var(--green)}.links{display:flex;gap:26px;font-size:14px;color:#536159}.links a:hover,.links .active{color:var(--green);font-weight:700}
+		.hero{padding:42px 0 25px}.eyebrow{font-size:11px;text-transform:uppercase;letter-spacing:1.3px;font-weight:800;color:var(--green)}h1{font-size:38px;letter-spacing:-1.3px;margin:9px 0}.hero p,.sub{color:var(--muted);font-size:14px;margin:0}
+		.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-bottom:24px}.card,.panel{background:var(--surface);border:1px solid var(--line);border-radius:12px}.card{padding:18px 20px}.label{font-size:12px;color:var(--muted)}.value{font-size:23px;font-weight:750;margin:8px 0 4px}.hint{font-size:12px;color:var(--muted)}
+		.panel{overflow:hidden}.panel-head{padding:20px 21px 15px}.panel h2{font-size:17px;margin:0 0 5px}.filters{padding:0 21px 17px;display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:10px}.field{height:41px;width:100%;padding:0 11px;border:1px solid #dfe6e1;border-radius:7px;background:white;color:var(--ink);font:inherit;font-size:13px;outline:none}.field:focus{border-color:#6d9c7d}.table-wrap{overflow-x:auto}table{width:100%;border-collapse:collapse;text-align:left}thead{background:#f7f9f7}th{font-size:10px;text-transform:uppercase;letter-spacing:.5px;color:var(--muted);padding:12px 17px;white-space:nowrap}td{padding:14px 17px;border-top:1px solid #edf0ed;font-size:13px;white-space:nowrap}tbody tr:hover{background:#fbfcfb}.crop{font-weight:650}.crop span{display:block;color:var(--muted);font-size:11px;font-weight:400;margin-top:3px}.price{font-weight:700}.up{color:#23804d;font-weight:650}.down{color:#bf5b49;font-weight:650}.foot{padding:13px 20px;border-top:1px solid var(--line);font-size:11px;line-height:1.55;color:var(--muted)}.empty{display:none;text-align:center;padding:28px;color:var(--muted);font-size:13px}footer{text-align:center;padding:25px 0 32px;color:var(--muted);font-size:11px}
+		@media(max-width:650px){.nav,.container{width:calc(100% - 28px)}.nav{gap:12px}.links{gap:14px;font-size:12px}.hero{padding-top:32px}h1{font-size:32px}.stats{gap:8px}.card{padding:13px 10px}.label,.hint{font-size:10px}.value{font-size:18px}.filters{grid-template-columns:1fr 1fr;padding:0 13px 14px}.filters .search{grid-column:1/-1}.panel-head{padding:17px 13px 13px}th,td{padding-left:12px;padding-right:12px}}
+	</style>
+</head>
+<body>
+	<header class="topbar"><nav class="nav" aria-label="Main navigation"><a class="brand" href="index.html">Krishi Mitra.com</a><div class="links"><a href="index.html">Home</a><a class="active" href="mandi.html" aria-current="page">Mandi Prices</a></div></nav></header>
+	<main class="container">
+		<section class="hero"><div class="eyebrow">Market intelligence</div><h1>Mandi Prices</h1><p>Explore crop prices from agricultural markets across India.</p></section>
+		<section class="stats" aria-label="Market overview"><article class="card"><div class="label">Markets covered</div><div class="value">6</div><div class="hint">Across 5 states</div></article><article class="card"><div class="label">Crops listed</div><div class="value">6</div><div class="hint">Commonly traded produce</div></article><article class="card"><div class="label">Average modal price</div><div class="value">₹2,683</div><div class="hint">Indicative price per quintal</div></article></section>
+		<section class="panel" aria-labelledby="prices-heading"><div class="panel-head"><h2 id="prices-heading">Latest market prices</h2><p class="sub">Compare minimum, modal and maximum prices per quintal.</p></div>
+			<div class="filters"><input class="field search" id="search" type="search" placeholder="Search crop or market" aria-label="Search crop or market"><select class="field" id="state" aria-label="Filter by state"><option value="">All states</option><option>Maharashtra</option><option>Rajasthan</option><option>Madhya Pradesh</option><option>Karnataka</option><option>Uttar Pradesh</option></select><select class="field" id="crop" aria-label="Filter by crop"><option value="">All crops</option><option>Wheat</option><option>Onion</option><option>Soybean</option><option>Tomato</option><option>Mustard</option><option>Rice</option></select></div>
+			<div class="table-wrap"><table><thead><tr><th>Commodity</th><th>Market</th><th>State</th><th>Min price</th><th>Modal price</th><th>Max price</th><th>Trend</th></tr></thead><tbody id="rows">
+				<tr data-crop="Wheat" data-state="Rajasthan"><td class="crop">Wheat<span>FAQ · per quintal</span></td><td>Kota</td><td>Rajasthan</td><td>₹2,275</td><td class="price">₹2,425</td><td>₹2,510</td><td class="up">↑ 2.1%</td></tr>
+				<tr data-crop="Onion" data-state="Maharashtra"><td class="crop">Onion<span>Medium · per quintal</span></td><td>Lasalgaon</td><td>Maharashtra</td><td>₹1,100</td><td class="price">₹1,650</td><td>₹2,100</td><td class="down">↓ 1.4%</td></tr>
+				<tr data-crop="Soybean" data-state="Madhya Pradesh"><td class="crop">Soybean<span>Yellow · per quintal</span></td><td>Indore</td><td>Madhya Pradesh</td><td>₹4,250</td><td class="price">₹4,620</td><td>₹4,780</td><td class="up">↑ 0.8%</td></tr>
+				<tr data-crop="Tomato" data-state="Karnataka"><td class="crop">Tomato<span>Local · per quintal</span></td><td>Kolar</td><td>Karnataka</td><td>₹1,400</td><td class="price">₹2,000</td><td>₹2,600</td><td class="up">↑ 3.2%</td></tr>
+				<tr data-crop="Mustard" data-state="Rajasthan"><td class="crop">Mustard<span>Black · per quintal</span></td><td>Jaipur</td><td>Rajasthan</td><td>₹5,100</td><td class="price">₹5,450</td><td>₹5,700</td><td class="down">↓ 0.6%</td></tr>
+				<tr data-crop="Rice" data-state="Uttar Pradesh"><td class="crop">Rice<span>Common · per quintal</span></td><td>Agra</td><td>Uttar Pradesh</td><td>₹2,050</td><td class="price">₹2,300</td><td>₹2,450</td><td class="up">↑ 1.1%</td></tr>
+			</tbody></table><div class="empty" id="empty">No matching prices. Try changing your filters.</div></div>
+			<div class="foot">Prices shown are illustrative sample values, not live market quotes. Confirm current rates with your local mandi before making trading decisions.</div>
+		</section><footer>Krishi Mitra.com · Farmer Friends</footer>
+	</main>
+	<script>
+		const search=document.getElementById('search'), state=document.getElementById('state'), crop=document.getElementById('crop');
+		const rows=[...document.querySelectorAll('#rows tr')], empty=document.getElementById('empty');
+		function filterRows(){const q=search.value.trim().toLowerCase();let count=0;rows.forEach(row=>{const show=row.textContent.toLowerCase().includes(q)&&(!state.value||row.dataset.state===state.value)&&(!crop.value||row.dataset.crop===crop.value);row.hidden=!show;if(show)count++;});empty.style.display=count?'none':'block';}
+		search.addEventListener('input',filterRows);state.addEventListener('change',filterRows);crop.addEventListener('change',filterRows);
+	</script>
+</body>
+</html>
