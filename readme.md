@@ -1,5 +1,8 @@
 ![Krishi Mitra home page](<Screenshot 2026-12-12 210230.png>)
-
+![Krishi Mitra home page](<Screenshot 2026-12-12 210230.png>)
+![Krishi Mitra screen 2](<Screenshot 2026-12-12 212723.png>)
+![Krishi Mitra screen 3](<Screenshot 2026-12-12 212751.png>)
+![Krishi Mitra screen 4](<Screenshot 2026-12-12 212807.png>)
 # Krishi Mitra.com — Farmer Friends
 
 A responsive, local-first farmer-to-trader marketplace prototype. The app uses plain HTML, CSS, and JavaScript; no build step, package install, account, or backend is required.
